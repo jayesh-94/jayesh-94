@@ -1,16 +1,44 @@
-## Hi there 👋
+# jayesh rathod
 
-<!--
-**jayesh-94/jayesh-94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSS Frontend Development Specialist | Focused Engineer
 
-Here are some ideas to get you started:
+Hello! I'm jayesh rathod, an enthusiastic developer just beginning my coding journey. I'm excited to learn and grow in the world of web development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About Me
+
+🌱 New to coding and excited to learn! My current grind score is **Casual** 🌱.
+
+---
+
+### Core Skills
+
+*   CSS
+*   HTML
+
+---
+
+### Featured Projects
+
+#### [Login-page](https://github.com/jayesh-94/Login-page)
+*This is my first git repository*
+⭐ 1
+
+#### [skills-introduction-to-github](https://github.com/jayesh-94/skills-introduction-to-github)
+*My clone repository*
+⭐ 0
+
+---
+
+### GitHub Stats
+
+I currently have **0 followers** and my repositories have gathered **1 total star**.
+
+![jayesh-94's GitHub stats](https://github-readme-stats.vercel.app/api?username=jayesh-94&show_icons=true&theme=radical)
+
+---
+
+### Connect
+
+[jayeshrathod6616@gmail.com](mailto:jayeshrathod6616@gmail.com)
